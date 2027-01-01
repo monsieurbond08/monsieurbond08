@@ -1,1 +1,46 @@
-404: Not Found
+# Hi, I'm [Peela Akhil Sai kumar] 👋
+
+**[Your Role, e.g., Full-Stack Developer / Backend Engineer]** focused on building [what you build—e.g., scalable web applications, reliable APIs, and data-driven tools] that solve [core problem you enjoy solving].
+
+---
+
+### 🛠 Tech Stack
+
+* **Languages:** [e.g., TypeScript, Python, SQL]
+* **Frontend:** [e.g., React, Next.js, Tailwind CSS]
+* **Backend:** [e.g., Node.js, FastAPI, PostgreSQL, Redis]
+* **Cloud & DevOps:** [e.g., Docker, AWS, GitHub Actions]
+
+---
+
+### 🚀 Featured Projects
+
+#### **[Project Name 1]** · [Repo Link] | [Live Demo]
+* **Problem & Solution:** [1 sentence explaining what it solves and who it's for.]
+* **Architecture & Impact:** [1–2 bullets on technical choices, performance gains, or key features you built.]
+* **Stack:** `Tech 1` · `Tech 2` · `Tech 3`
+
+#### **[Project Name 2]** · [Repo Link] | [Live Demo]
+* **Problem & Solution:** [1 sentence explaining what it solves and who it's for.]
+* **Architecture & Impact:** [1–2 bullets on technical choices, performance gains, or key features you built.]
+* **Stack:** `Tech 1` · `Tech 2` · `Tech 3`
+
+#### **[Project Name 3]** · [Repo Link]
+* **Problem & Solution:** [1 sentence explaining what it solves and who it's for.]
+* **Architecture & Impact:** [1–2 bullets on technical choices, performance gains, or key features you built.]
+* **Stack:** `Tech 1` · `Tech 2` · `Tech 3`
+
+---
+
+### 🌱 Currently Exploring
+* [Topic, tool, or architecture pattern you are currently learning or building with]
+* [Second focus area, open-source contribution, or certification]
+
+---
+
+### 📫 Connect
+* **Portfolio:** [yourwebsite.com]
+* **LinkedIn:** [linkedin.com]
+* **Email:** [you@example.com]
+* **X / Blog:** [@yourhandle]
+*
